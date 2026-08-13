@@ -1,0 +1,14 @@
+prefix=/usr/local/Qt-5.15.19
+exec_prefix=${prefix}
+libdir=${prefix}/lib
+includedir=${prefix}/include
+
+
+Name: Qt5 MultimediaWidgets
+Description: Qt MultimediaWidgets module
+Version: 5.15.19
+Libs: -L${libdir} -lQt5MultimediaWidgets 
+Libs.private: -L/usr/local/Cellar/openssl@1.1/1.1.1w/lib /usr/local/Qt-5.15.19/lib/libQt5Multimedia.a /usr/local/Qt-5.15.19/lib/libQt5Widgets.a -lz /usr/local/Qt-5.15.19/lib/libQt5Gui.a -framework Metal -framework CoreGraphics /usr/local/Qt-5.15.19/lib/libqtlibpng.a /usr/local/Qt-5.15.19/lib/libQt5Network.a -framework SystemConfiguration -framework GSS -lssl -lcrypto /usr/local/Qt-5.15.19/lib/libQt5Core.a -framework DiskArbitration -framework IOKit -lm -framework AppKit -framework Security -framework ApplicationServices -framework CoreServices -framework CoreFoundation -framework Foundation /usr/local/Qt-5.15.19/lib/libqtpcre2.a /usr/local/Qt-5.15.19/lib/libQt5Multimedia.a -L/usr/local/Cellar/openssl@1.1/1.1.1w/lib /usr/local/Qt-5.15.19/lib/libQt5Gui.a -framework Metal -framework CoreGraphics /usr/local/Qt-5.15.19/lib/libqtlibpng.a /usr/local/Qt-5.15.19/lib/libQt5Network.a -framework SystemConfiguration -framework GSS -lssl -lcrypto /usr/local/Qt-5.15.19/lib/libQt5Core.a -framework DiskArbitration -framework IOKit -lm -framework AppKit -framework Security -framework ApplicationServices -framework CoreServices -framework CoreFoundation -framework Foundation /usr/local/Qt-5.15.19/lib/libqtpcre2.a   
+Cflags: -DQT_MULTIMEDIAWIDGETS_LIB -I${includedir}/QtMultimediaWidgets -I${includedir}
+Requires: Qt5Core Qt5Gui Qt5Multimedia Qt5Widgets
+
